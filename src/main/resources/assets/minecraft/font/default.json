@@ -1,0 +1,121 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/axe.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue701"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/mace.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue702"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/nethop.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue703"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/pot.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue704"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/smp.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue705"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/sword.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue706"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/uhc.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue707"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/vanilla.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue708"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:subtiers/dia_smp.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue806"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/cart.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue70a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/spear.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue70b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:mctiers/overall.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\ue810"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "astratiers:logo.png",
+      "ascent": 7,
+      "height": 20,
+      "chars": [
+        "\ue900"
+      ]
+    }
+  ]
+}

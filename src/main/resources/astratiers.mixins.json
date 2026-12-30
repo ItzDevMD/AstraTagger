@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.astratiers.tagger.mixin",
+  "refmap": "astratiers.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinChatTypeBound",
+    "MixinEntityRenderer",
+    "MixinLivingEntityRenderer",
+    "MixinPlayerTabOverlay",
+    "MixinTextDisplayRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
