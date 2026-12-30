@@ -123,7 +123,7 @@ public class PlayerInfoScreen extends AScreen {
     @Override
     protected void draw(@NotNull Gfx g, int mouseX, int mouseY, float delta) {
         int x = this.panelX(), y = this.panelY(), cx = this.width / 2;
-        g.centeredText(this.font, this.title, cx, y - 12, 0xFFFFFFFF);
+        g.centeredText(this.font, this.title.getString(), cx, y - 12, 0xFFFFFFFF);
         g.clipped(this.skin, delta, cx - 40, y + 4, cx + 40, y + 90);
 
         g.text(this.font, "\u00a7lPosition", x + 9, y + 92, 0xFFFFFFFF);
