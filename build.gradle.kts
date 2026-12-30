@@ -6,3 +6,5 @@ plugins {
     id("net.fabricmc.fabric-loom") version "1.17-SNAPSHOT" apply false
     id("io.freefair.lombok") version "9.5.0" apply false
 }
+
+extra["modVersion"] = providers.gradleProperty("mod_version").get()
